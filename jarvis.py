@@ -46,7 +46,7 @@ voices = engine.getProperty('voices')
 engine.setProperty('voice', voices[0].id)  # Set voice to last available one
 
 # OpenAI API Key
-openai.api_key = "API KEY HERE"
+openai.api_key = "api_key here"
 
 def chat_with_gpt(prompt):
     try:
@@ -102,7 +102,7 @@ def search_wikihow(query, max_results=10, lang="en"):
 
 # Function to get the latest news
 def news():
-    main_url = 'http://newsapi.org/v2/top-headlines?sources=techcrunch&apikey=07e0756353fb4c1f86c3b465d0e426a7'
+    main_url = 'api_key here'
     
     main_page = requests.get(main_url).json()
     #print(main_page)
