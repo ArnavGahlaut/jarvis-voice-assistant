@@ -46,7 +46,7 @@ voices = engine.getProperty('voices')
 engine.setProperty('voice', voices[0].id)  # Set voice to last available one
 
 # OpenAI API Key
-openai.api_key = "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"
+openai.api_key = "API KEY HERE"
 
 def chat_with_gpt(prompt):
     try:
